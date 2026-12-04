@@ -1,0 +1,9 @@
+<labwc_config>
+  <core>
+  </core>
+  <theme>
+    <cornerRadius>10</cornerRadius>
+    <name>labAdwaita-dark</name>
+    <icon>Adwaita</icon>
+  </theme>
+</labwc_config>
