@@ -1,3 +1,4 @@
+# Minimal set of packages (list from archiso's "baseline" profile with some packages removed)
 base
 linux
 mkinitcpio
@@ -8,11 +9,12 @@ pv
 qemu-guest-agent
 syslinux
 
+# paru (AUR helper) and chaotic-aur package repo
 chaotic-keyring
 chaotic-mirrorlist
 paru
-grub
 
+# Additional system packages
 intel-ucode
 amd-ucode
 mkinitcpio-firmware
@@ -20,28 +22,32 @@ linux-firmware
 dosfstools
 ntfs-3g
 ntfsprogs
+grub
 
+# Network and audio support 
 networkmanager
 pulseaudio
 pulseaudio-alsa
 
+# Window manager 
 labwc
 labwc-tweaks
 labwc-themes
 labwc-menu-generator
 swaybg
 
+# Login manager
 greetd
 greetd-tuigreet
 
+# Minimum Xfce components 
 xfce4-panel
 xfce4-session
 xfce4-notifyd
 polkit-gnome
-exo
-
 libappindicator
 
+# Xfce plugins
 xfce4-appfinder
 xfce4-mount-plugin
 xfce4-pulseaudio-plugin
@@ -51,6 +57,7 @@ xfce4-clipman-plugin
 xfce4-power-manager
 network-manager-applet
 
+# Xfce utilities 
 thunar
 thunar-volman
 gvfs
@@ -58,6 +65,7 @@ xfce4-taskmanager
 xfce4-screenshooter
 pavucontrol
 
+# Other apps
 kitty
 nano
 htop
@@ -68,7 +76,6 @@ helium-browser-bin
 libreoffice-fresh
 flatpak
 gparted
-
 wikiman
 arch-wiki-docs
 
