@@ -13,7 +13,7 @@ Please see [the archiso wiki page](https://wiki.archlinux.org/title/Archiso) for
 - Packages from the AUR can be installed via `paru`, alternatively [chaotic-aur](https://aur.chaotic.cx/) is also included as a custom repository
 - Flatpak pre-installed
 
-Please refer to `packages.x86_64` for the full package list.
+Please refer to [`packages.x86_64`](https://github.com/knbn1/knb-archiso/blob/main/packages.x86_64) for the full package list.
 
 ## Installation:
 
