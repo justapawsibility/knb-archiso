@@ -1,6 +1,7 @@
-labwc-menu-generator -n > $HOME/.config/labwc/menu.xml &
+labwc-menu-generator -I -n > $HOME/.config/labwc/menu.xml &
 labwc --reconfigure &
 xfce4-panel &
 polkit-gnome &
 swaybg -i ~/wallpaper.png -m fill &
 nm-applet --indicator &
+pulseaudio --daemonize &
