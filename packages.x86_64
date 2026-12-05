@@ -23,6 +23,7 @@ ntfsprogs
 
 networkmanager
 pulseaudio
+pulseaudio-alsa
 
 labwc
 labwc-tweaks
