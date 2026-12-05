@@ -37,6 +37,7 @@ greetd
 greetd-tuigreet
 
 xfce4-panel
+xfce4-session
 xfce4-notifyd
 polkit-gnome
 exo
