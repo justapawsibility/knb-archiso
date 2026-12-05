@@ -1,6 +1,4 @@
 base
-cloud-init
-hyperv
 linux
 mkinitcpio
 mkinitcpio-archiso
@@ -9,7 +7,6 @@ openssh
 pv
 qemu-guest-agent
 syslinux
-virtualbox-guest-utils-nox
 
 chaotic-keyring
 chaotic-mirrorlist
@@ -70,4 +67,7 @@ helium-browser-bin
 libreoffice-fresh
 flatpak
 gparted
+
+wikiman
+arch-wiki-docs
 
