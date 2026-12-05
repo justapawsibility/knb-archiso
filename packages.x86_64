@@ -53,10 +53,11 @@ network-manager-applet
 
 thunar
 thunar-volman
-xfce4-terminal
 xfce4-taskmanager
 xfce4-screenshooter
+pavucontrol
 
+kitty
 nano
 htop
 fastfetch
