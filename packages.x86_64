@@ -48,7 +48,8 @@ greetd-tuigreet
 xfce4-panel
 xfce4-session
 xfce4-notifyd
-xfce4-screensaver
+xfce4-settings
+swaylock-effects
 polkit-gnome
 libappindicator
 
