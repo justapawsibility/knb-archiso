@@ -1,7 +1,7 @@
-labwc-menu-generator -I -n > $HOME/.config/labwc/menu.xml &
-labwc --reconfigure &
 xfce4-panel &
-polkit-gnome &
 swaybg -i ~/wallpaper.png -m fill &
+thunar --daemon &
 nm-applet --indicator &
 pulseaudio --daemonize &
+udiskie --tray &
+/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1

@@ -6,7 +6,7 @@ Please see [the archiso wiki page](https://wiki.archlinux.org/title/Archiso) for
 
 ## Features:
 - Minimalistn't Wayland `labwc` compositor, as well as `xfce4-panel` with some plugins
-- `kitty` as the terminal app
+- `xfce4-terminal` as the terminal app
 - NetworkManager and Pulseaudio support
 - Pre-configured Helium Browser
 - Bundled applications: `nano`, `htop`, `parole`, `mousepad`, `libreoffice-fresh`, `gparted`, `thunar`, `wikiman`
@@ -31,11 +31,12 @@ You can flash it to an external drive with your tool of choice, `dd` works fine 
 
 ## Notes:
 - Compiled `.iso` image size is roughly 1.9GB.
-- Tested both on QEMU and several laptops. I've tried my best to ensure compatibility by installing both `linux-firmware` and `mkinitcpio-firmware` but stability is not guaranteed for every device. You may need to do some manual configuration for things such as NVIDIA drivers.
+- Tested both on QEMU and several laptops, but stability is not guaranteed for every device. You may need to do some manual configuration for things such as NVIDIA drivers.
 - The default user (autologin) is `live` without a password.
 - `greetd` (in conjunction with `greetd-tuigreet`) is used as the login manager.
-- No installer application included, this is meant to be used purely as a live environment. You can however manually install by using `pacstrap` and copying over my configuration files.
+- No installer application included, this is meant to be used purely as a live environment. You can however manually install by using `pacstrap` and copying over my configuration files from `/home/live/.config`.
 - This software is provided as is, if you want to make your own profile then feel free to use mine as a template. Of course it's recommended you follow the [actual guide on the ArchWiki](https://wiki.archlinux.org/title/Archiso).
 
 ## Known bugs
 - Virtualbox does not make it to the desktop. I don't know why, maybe the bundled Guest Additions are causing it? The `.iso` image works fine everywhere else.
+- Polkit non-functional. Not too sure, currently trying out some different auth agents.
