@@ -17,7 +17,9 @@ Please refer to [`packages.x86_64`](https://github.com/knbn1/knb-archiso/blob/ma
 
 ## Installation:
 
-You will need approx. 5GB of available space to compile it yourself.
+Notes:
+- You will need approx. 5GB of available space to compile it yourself.
+- You may need the [chaotic-aur](https://aur.chaotic.cx/) repo installed on the host before compiling.
 
 `git clone` this repo to download the profile. DO NOT `cd` into it yet!
 
