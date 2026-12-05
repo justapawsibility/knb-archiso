@@ -2,13 +2,14 @@
 
 An Archiso profile. I used the `baseline` profile as a base, and added my own stuff to it.
 
-Please see [the wiki page](https://wiki.archlinux.org/title/Archiso) if you have no clue what I'm talking about.
+Please see [the archiso wiki page](https://wiki.archlinux.org/title/Archiso) for more information.
 
 ## Features:
-- Minimalistn't Wayland `xfce4` environment with `labwc` as the compositor, as well as some plugins
+- Minimalistn't Wayland `labwc` compositor, as well as `xfce4-panel` with some plugins
+- `kitty` as the terminal app
 - NetworkManager and Pulseaudio support
 - Pre-configured Helium Browser
-- Bundled applications: `nano`, `htop`, `parole`, `mousepad`, `libreoffice-fresh`, `gparted`, `thunar`
+- Bundled applications: `nano`, `htop`, `parole`, `mousepad`, `libreoffice-fresh`, `gparted`, `thunar`, `wikiman`
 - Packages from the AUR can be installed via `paru`, alternatively [chaotic-aur](https://aur.chaotic.cx/) is also included as a custom repository
 - Flatpak pre-installed
 
@@ -18,7 +19,7 @@ Please refer to `packages.x86_64` for the full package list.
 
 You will need approx. 5GB of available space to compile it yourself.
 
-`git clone` this repo to download the profile. DO NOT `cd` into it!
+`git clone` this repo to download the profile. DO NOT `cd` into it yet!
 
 Make sure you have `archiso` installed on your system and run `mkarchiso -v -r -w workdir -o output knb-archiso`
 
@@ -28,10 +29,10 @@ You can flash it to an external drive with your tool of choice, `dd` works fine 
 
 ## Notes:
 - Compiled `.iso` image size is roughly 1.9GB.
-- Tested both on QEMU and several laptops. I've tried my best to ensure compatibility by installing both `linux-firmware` and `mkinitcpio-firmware` but stability is not guaranteed for every device. It works well on my machine, you may need to do some manual configuration for things such as NVIDIA drivers.
-- The default user (autologin'd) is `live` without a password.
+- Tested both on QEMU and several laptops. I've tried my best to ensure compatibility by installing both `linux-firmware` and `mkinitcpio-firmware` but stability is not guaranteed for every device. You may need to do some manual configuration for things such as NVIDIA drivers.
+- The default user (autologin) is `live` without a password.
 - `greetd` (in conjunction with `greetd-tuigreet`) is used as the login manager.
-- No installer application included, this is meant to be used purely as a live environment.
+- No installer application included, this is meant to be used purely as a live environment. You can however manually install by using `pacstrap` and copying over my configuration files.
 - This software is provided as is, if you want to make your own profile then feel free to use mine as a template. Of course it's recommended you follow the [actual guide on the ArchWiki](https://wiki.archlinux.org/title/Archiso).
 
 ## Known bugs
