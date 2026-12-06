@@ -1,7 +1,5 @@
-xfce4-panel &
+lxqt-session &
 swaybg -i ~/wallpaper.png -m fill &
 thunar --daemon &
 nm-applet --indicator &
 pulseaudio --daemonize &
-udiskie --tray &
-/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1

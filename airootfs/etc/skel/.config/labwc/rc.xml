@@ -2,8 +2,7 @@
   <core>
   </core>
   <theme>
-    <cornerRadius>10</cornerRadius>
-    <name>labAdwaita-dark</name>
-    <icon>Adwaita</icon>
+    <name>labTeallach</name>
+    <icon>breeze-dark</icon>
   </theme>
 </labwc_config>

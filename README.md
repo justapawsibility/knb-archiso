@@ -1,14 +1,14 @@
 # KNBnoob1's custom Archiso profile
 
-An Archiso profile. I used the `baseline` profile as a base, and added my own stuff to it.
+An Archiso profile.
 
-Please see [the archiso wiki page](https://wiki.archlinux.org/title/Archiso) for more information.
+Please see [the archiso wiki page](https://wiki.archlinux.org/title/Archiso) for more information on what `archiso` is and how to use it.
 
 ## Features:
-- Minimalistn't Wayland `labwc` compositor, as well as `xfce4-panel` with some plugins
-- `xfce4-terminal` as the terminal app
+- Minimalistn't Wayland `labwc` compositor, running a customized `lxqt` session + `swaylock-effects`
+- `qterminal` as the terminal app
 - NetworkManager and Pulseaudio support
-- Bundled applications: `nano`, `htop`, `parole`, `mousepad`, `libreoffice-fresh`, `gparted`, `thunar`, `wikiman`, `arch-wiki-docs`, `librewolf`, `ristretto`. If you wish, you can remove `libreoffice-fresh`, `wikiman`, `arch-wiki-docs` and `librewolf` from `packages.x86_64` for a slimmer system.
+- Bundled applications: `nano`, `htop`, `fastfetch`, `parole`, `mousepad`, `libreoffice-fresh`, `gparted`, `thunar`, `wikiman`, `arch-wiki-docs`, `librewolf`. If you wish, you can remove `libreoffice-fresh`, `wikiman`, `arch-wiki-docs` and `librewolf` from `packages.x86_64` for a slimmer system.
 - Packages from the AUR can be installed via `paru`, alternatively [chaotic-aur](https://aur.chaotic.cx/) is also included as a custom repository for some pre-built AUR packages.
 - Flatpak pre-installed
 
@@ -24,13 +24,13 @@ Notes:
 
 Make sure you have `archiso` installed on your system and run `mkarchiso -v -r -w workdir -o output knb-archiso`
 
-The resulting `.iso` image will be placed in `output/`
+The resulting `.iso` image will be saved to `output/knb-archiso-yyyy.mm.dd-x86_64.iso`
 
 You can flash it to an external drive with your tool of choice, `dd` works fine enough.
 
 ## Notes:
-- Compiled `.iso` image size is roughly 1.9GB. 
-- Depending on your use case, 4GB of RAM is recommended. Around 2.2GB of that goes to initializing the root filesystem and `cowspace` in RAM.
+- Compiled `.iso` image size is roughly 2.1GB. 
+- 4GB of RAM is recommended for most use cases. Around 2.5GB of that goes to initializing the root filesystem and `cowspace` in RAM.
 - Tested both on QEMU and several laptops, but stability is not guaranteed for every device. You may need to do some manual configuration for things such as NVIDIA drivers.
 - The default user (autologin) is `live` with no password.
 - `greetd` (in conjunction with `greetd-tuigreet`) is used as the login manager.

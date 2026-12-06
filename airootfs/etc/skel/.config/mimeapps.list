@@ -1,0 +1,9 @@
+[Default Applications]
+text/plain=org.xfce.mousepad.desktop
+application/xml=org.xfce.mousepad.desktop
+application/octet-stream=org.xfce.mousepad.desktop
+
+[Added Associations]
+text/plain=org.xfce.mousepad.desktop;
+application/xml=org.xfce.mousepad.desktop;
+application/octet-stream=org.xfce.mousepad.desktop;
