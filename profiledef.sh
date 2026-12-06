@@ -4,7 +4,7 @@
 iso_name="knb-archiso"
 iso_label="KNBARCH_$(date --date="@${SOURCE_DATE_EPOCH:-$(date +%s)}" +%Y%m)"
 iso_publisher="KNBnoob1 <https://knbn1.github.io>"
-iso_application="derived from archiso's baseline preset"
+iso_application="a custom archiso profile"
 iso_version="$(date --date="@${SOURCE_DATE_EPOCH:-$(date +%s)}" +%Y.%m.%d)"
 install_dir="arch"
 bootmodes=('bios.syslinux'
