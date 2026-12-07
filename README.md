@@ -22,9 +22,15 @@ Notes:
 
 `git clone` this repo to download the profile. DO NOT `cd` into it yet!
 
-Make sure you have `archiso` installed on your system and run `mkarchiso -v -r -w workdir -o output knb-archiso`
+Make sure you have `archiso` installed on your system and build it according to [the wiki instructions](https://wiki.archlinux.org/title/Archiso#Build_the_ISO).
 
-The resulting `.iso` image will be saved to `output/knb-archiso-yyyy.mm.dd-x86_64.iso`
+Assuming we're working in `~/archiso-work` and outputting to `~/archiso-out`:
+
+`mkarchiso -v -r -w ~/archiso-work -o ~/archiso-out knb-archiso`
+
+If you get a "disk quota exceeded" error, you should change the work directory to another place instead of `/tmp`.
+
+The resulting `.iso` image will be named `knb-archiso-yyyy.mm.dd-x86_64.iso`, located in whatever you set the output directory as.
 
 You can flash it to an external drive with your tool of choice, `dd` works fine enough.
 
