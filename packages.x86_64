@@ -29,8 +29,13 @@ flatpak
 
 # Network and audio support 
 networkmanager
-pulseaudio
-pulseaudio-alsa
+pipewire
+pipewire-audio
+pipewire-alsa
+pipewire-jack
+lib32-pipewire
+lib32-pipewire-jack
+pipewire-pulse
 
 # Window manager 
 labwc
@@ -63,7 +68,6 @@ lxqt-session
 lxqt-sudo
 lxqt-themes
 lxqt-wayland-session
-pavucontrol-qt
 openbox
 breeze
 qterminal
@@ -81,6 +85,7 @@ thunar-archive-plugin
 thunar-media-tags-plugin
 gvfs
 gvfs-mtp
+pwvucontrol
 nano
 htop
 fastfetch
