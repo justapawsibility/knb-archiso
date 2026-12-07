@@ -30,11 +30,10 @@ flatpak
 # Network and audio support 
 networkmanager
 pipewire
+lib32-pipewire
 pipewire-audio
 pipewire-alsa
 pipewire-jack
-lib32-pipewire
-lib32-pipewire-jack
 pipewire-pulse
 
 # Window manager 
